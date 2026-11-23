@@ -286,6 +286,10 @@ const rootPath = getRootPath(),
                         <h4 class="font-semibold text-gray-500 pt-2 text-sm">Soil &amp; Foundation</h4>
                         <a href="${rootPath}Product_details/road_roller_models.html" class="mobile-submenu-link"><i class="fa-solid fa-road w-6 text-secondary"></i> Road Rollers</a>
                         <a href="${rootPath}Product_details/excavator_drum_compactor.html" class="mobile-submenu-link"><i class="fa-solid fa-weight-hanging w-6 text-secondary"></i> Excavator Drum Compactor</a>
+                        <a href="${rootPath}Product_details/suspended_rope_platform.html" class="mobile-submenu-link"><i class="fa-solid fa-elevator w-6 text-secondary"></i> Suspended Platforms</a>
+                        <a href="${rootPath}Product_details/mini_lift_models.html" class="mobile-submenu-link"><i class="fa-solid fa-dolly w-6 text-secondary"></i> Mini Lifts / Cranes</a>
+                        <a href="${rootPath}Product_details/industrial_cutting_tools.html" class="mobile-submenu-link"><i class="fa-solid fa-crosshairs w-6 text-secondary"></i> Industrial Cutters</a>
+                        <h4 class="font-semibold text-gray-500 pt-2 text-sm">Light Equipment</h4>
                         <a href="${rootPath}Product_details/plate_compactor_models.html" class="mobile-submenu-link"><i class="fa-solid fa-compress w-6 text-secondary"></i> Plate Compactors</a>
                         <h4 class="font-semibold text-gray-500 pt-2 text-sm">Rebar Processing</h4>
                         <a href="${rootPath}Product_details/bar_bending_models.html" class="mobile-submenu-link"><i class="fa-solid fa-rotate-left w-6 text-secondary"></i> Bar Bending Machine</a>
